@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kestrel Garage &amp; Auto — Concept Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#141619;--steel:#21252B;--yellow:#F2C900;--ink:#F3F5F7;--muted:#9CA5B0;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .stripe{height:8px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 14px,#141619 14px 28px)}
+  header{background:#0E1012;border-bottom:1px solid #2D323A}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+  .logo{font-family:Oswald,Impact,sans-serif;font-size:26px;letter-spacing:.05em;text-transform:uppercase}
+  .logo span{color:var(--yellow)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:4px;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+  .btn-y{background:var(--yellow);color:#111}
+  .btn-g{border:1.5px solid #4A525E;color:#fff}
+  .hero{padding:44px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+  .badge{display:inline-block;border:1px solid var(--yellow);color:var(--yellow);font-size:12px;font-weight:700;padding:4px 10px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
+  h1{font-family:Oswald,sans-serif;font-size:clamp(36px,5.2vw,58px);line-height:1.0;text-transform:uppercase;margin-bottom:14px}
+  .lead{color:var(--muted);font-size:16.5px;margin-bottom:22px}
+  .eng-wrap{position:relative;border:3px solid var(--yellow);border-radius:6px;overflow:hidden}
+  .eng-wrap img{width:100%;height:320px;object-fit:cover;display:block}
+  .eng-cap{position:absolute;bottom:0;left:0;right:0;background:rgba(14,16,18,.88);padding:10px 14px;font-size:13px;font-weight:700;color:var(--yellow);display:flex;justify-content:space-between}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:10px 0 52px}
+  .tile{background:var(--steel);border-top:3px solid var(--yellow);padding:18px;border-radius:4px}
+  .tile h3{font-family:Oswald,sans-serif;font-size:19px;text-transform:uppercase;margin-bottom:6px}
+  .tile p{font-size:13.5px;color:var(--muted)}
+  footer{background:#0E1012;border-top:1px solid #2D323A;padding:18px 0;text-align:center;color:var(--muted);font-size:13px}
+  @media(max-width:760px){.hero,.grid4{grid-template-columns:1fr}.eng-wrap img{height:220px}}
+</style></head><body>
+<div style="background:#2B2600;color:#FFF6C2;font:600 12px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;">
+  <span>Concept design by <strong>WiscoWebCo</strong> — fictional business, for demonstration only.</span>
+  <a href="../index.html#portfolio" style="color:#FFF6C2;text-decoration:underline;opacity:.9;">← Back to Portfolio</a>
+</div>
+<div class="stripe"></div>
+<header><div class="wrap nav">
+  <div class="logo">KESTREL <span>GARAGE</span></div>
+  <a class="btn btn-y" href="#book">Call (555) 010-6780</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="badge">Domestic · Trucks · Diesel · Import</span>
+      <h1>STRAIGHT TALK. SOLID WRENCHING. NO DEALERSHIP MARKUPS.</h1>
+      <p class="lead">Check-engine diagnostics, brakes, suspension, and transmission work done right the first time — with written estimates before we touch a bolt.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-y" href="#book">Schedule Drop-Off</a>
+        <a class="btn btn-g" href="#services">View Shop Services</a>
+      </div>
+    </div>
+    <div class="eng-wrap">
+      <img src="../assets/photos/mechanic.webp" alt="Close-up of a car engine in an auto repair shop">
+      <div class="eng-cap"><span>3-Year / 36,000-Mile Parts &amp; Labor Warranty</span><span>Mon–Fri 7am–5:30pm</span></div>
+    </div>
+  </section>
+  <section class="grid4" id="services">
+    <div class="tile"><h3>Engine &amp; Diagnostics</h3><p>OEM-grade scan tools, misfires, electrical faults, and drivability troubleshooting.</p></div>
+    <div class="tile"><h3>Brakes &amp; Chassis</h3><p>Pads, rotors, calipers, wheel bearings, ball joints, and rust-belt brake lines.</p></div>
+    <div class="tile"><h3>Fleet &amp; Work Trucks</h3><p>Priority bay turnaround for local contractors, vans, and light-duty diesel pickups.</p></div>
+    <div class="tile" id="book"><h3>Tires &amp; Maintenance</h3><p>Synthetic oil service, alignments, batteries, alternators, and pre-trip inspections.</p></div>
+  </section>
+</main>
+<footer>Kestrel Garage &amp; Auto (Fictional Concept) · (555) 010-6780</footer>
+</body></html>

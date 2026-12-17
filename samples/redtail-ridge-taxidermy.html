@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redtail Ridge Taxidermy — Concept Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4EFE6;--cedar:#2C2018;--moss:#3B5037;--amber:#B97A2B;--ink:#261E18;--muted:#685D53;--line:#DED3C2;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Lato,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{background:var(--cedar);color:#F4EFE6;border-bottom:3px solid var(--amber)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:12px}
+  .logo{font-family:Bitter,Georgia,serif;font-size:22px;font-weight:800;letter-spacing:.02em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border-radius:6px;font-weight:700;font-size:14px;text-decoration:none}
+  .btn-m{background:var(--moss);color:#fff}
+  .btn-a{background:var(--amber);color:#fff}
+  .hero{padding:42px 0;display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center}
+  .stag{border:6px solid #fff;border-radius:10px;overflow:hidden;box-shadow:0 16px 36px rgba(44,32,24,.15)}
+  .stag img{width:100%;height:320px;object-fit:cover;display:block}
+  .kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--moss);margin-bottom:10px}
+  h1{font-family:Bitter,Georgia,serif;font-size:clamp(30px,4.2vw,44px);line-height:1.1;color:var(--cedar);margin-bottom:14px}
+  .lead{color:var(--muted);font-size:16px;margin-bottom:22px}
+  .rates{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-bottom:50px}
+  .rates h2{font-family:Bitter,serif;font-size:24px;color:var(--cedar);margin-bottom:14px}
+  .r-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .r-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+  .r-card strong{display:block;font-family:Bitter,serif;font-size:16px;color:var(--cedar)}
+  .r-card .pr{font-size:22px;font-weight:800;color:var(--moss);margin:4px 0}
+  .r-card small{color:var(--muted);font-size:13px}
+  footer{background:var(--cedar);color:#D5C8BA;padding:18px 0;text-align:center;font-size:13px}
+  @media(max-width:760px){.hero,.r-grid{grid-template-columns:1fr}.stag img{height:220px}}
+</style></head><body>
+<div style="background:#241912;color:#F4EFE6;font:600 12px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;">
+  <span>Concept design by <strong>WiscoWebCo</strong> — fictional business, for demonstration only.</span>
+  <a href="../index.html#portfolio" style="color:#F4EFE6;text-decoration:underline;opacity:.9;">← Back to Portfolio</a>
+</div>
+<header><div class="wrap nav">
+  <div class="logo">REDTAIL RIDGE TAXIDERMY</div>
+  <a class="btn btn-a" href="#rates">Drop-Off &amp; Pricing</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="stag"><img src="../assets/photos/taxidermy.webp" alt="Antlered stag resting in a sunlit forest"></div>
+    <div>
+      <div class="kicker">Lifelike Big Game · Waterfowl · Fish Mounts</div>
+      <h1>Preserve the hunt with museum-grade detail.</h1>
+      <p class="lead">Anatomy-accurate whitetail shoulder mounts, European skulls, upland birds, and custom hardwood habitats — crafted with patience and respect for the outdoors.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-m" href="#rates">View Mount Rates</a>
+        <a class="btn btn-a" href="#rates">Field-Care Guide</a>
+      </div>
+    </div>
+  </section>
+  <section class="rates" id="rates">
+    <h2>Studio Mount Rates (Sample)</h2>
+    <div class="r-grid">
+      <div class="r-card"><strong>Whitetail Shoulder</strong><div class="pr">$750</div><small>Custom form, hand-finished ear &amp; eye detail</small></div>
+      <div class="r-card"><strong>European Skull</strong><div class="pr">$185</div><small>Beetle-cleaned, whitened &amp; oak plaque optional</small></div>
+      <div class="r-card"><strong>Waterfowl / Upland</strong><div class="pr">$395</div><small>Standing or flying pose on natural driftwood</small></div>
+      <div class="r-card"><strong>Drop-Off Hours</strong><div class="pr" style="font-size:17px">By Appt.</div><small>24/7 freezer drop available · Call (555) 010-9481</small></div>
+    </div>
+  </section>
+</main>
+<footer>Redtail Ridge Taxidermy (Fictional Concept) · Studio Line (555) 010-9481</footer>
+</body></html>

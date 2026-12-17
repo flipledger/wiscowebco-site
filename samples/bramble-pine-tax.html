@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bramble &amp; Pine Tax Prep — Concept Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#FAF8F2;--green:#153628;--brass:#A68033;--ink:#1D2420;--muted:#5B6660;--line:#DDD7C7;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{border-bottom:2px solid var(--green)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:12px}
+  .logo{font-family:Newsreader,Georgia,serif;font-size:25px;font-weight:700;color:var(--green)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border-radius:4px;font-weight:600;font-size:13.5px;text-decoration:none}
+  .btn-g{background:var(--green);color:#FAF8F2}
+  .hero{padding:44px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+  .kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--brass);margin-bottom:10px}
+  h1{font-family:Newsreader,Georgia,serif;font-size:clamp(34px,4.5vw,50px);line-height:1.08;color:var(--green);margin-bottom:14px}
+  .lead{color:var(--muted);font-size:16px;margin-bottom:22px}
+  .img-box{border:1px solid var(--line);padding:8px;background:#fff}
+  .img-box img{width:100%;height:280px;object-fit:cover;display:block}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);margin-bottom:48px}
+  .tier{padding:28px 22px;border-right:1px solid var(--line)}
+  .tier:last-child{border-right:0}
+  .tier small{display:block;color:var(--brass);font-weight:700;text-transform:uppercase;font-size:11.5px;letter-spacing:.08em;margin-bottom:6px}
+  .tier h3{font-family:Newsreader,serif;font-size:23px;color:var(--green);margin-bottom:8px}
+  .tier p{font-size:14px;color:var(--muted)}
+  footer{background:var(--green);color:#C9DDD3;padding:20px 0;text-align:center;font-size:13px}
+  @media(max-width:760px){.hero,.tiers{grid-template-columns:1fr}.tier{border-right:0;border-bottom:1px solid var(--line)}.img-box img{height:210px}}
+</style></head><body>
+<div style="background:#153628;color:#F4EFE2;font:600 12px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;">
+  <span>Concept design by <strong>WiscoWebCo</strong> — fictional business, for demonstration only.</span>
+  <a href="../index.html#portfolio" style="color:#F4EFE2;text-decoration:underline;opacity:.9;">← Back to Portfolio</a>
+</div>
+<header><div class="wrap nav">
+  <div class="logo">Bramble &amp; Pine Tax Prep</div>
+  <a class="btn btn-g" href="#tiers">Book Tax Review</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="kicker">Individual · Small Business · Farm &amp; Trade Returns</div>
+      <h1>Clear tax filings, fewer surprises next April.</h1>
+      <p class="lead">Year-round tax preparation and bookkeeping for families, sole proprietors, LLCs, and independent tradespeople — plain English, transparent flat fees.</p>
+      <a class="btn btn-g" href="#tiers">Upload Checklist &amp; Schedule</a>
+    </div>
+    <div class="img-box"><img src="../assets/photos/tax.webp" alt="Financial calculator and pen on an accounting desk"></div>
+  </section>
+  <section class="tiers" id="tiers">
+    <div class="tier"><small>Personal Returns</small><h3>Individuals &amp; Families</h3><p>Federal and state e-filing, retirement distributions, rental properties, and itemized deductions reviewed line by line.</p></div>
+    <div class="tier"><small>Schedule C &amp; LLCs</small><h3>Small Business &amp; Trades</h3><p>Quarterly estimated taxes, equipment depreciation, mileage tracking, and clean year-end P&amp;L prep.</p></div>
+    <div class="tier"><small>Drop-Off or Virtual</small><h3>Simple Document Portal</h3><p>Drop off a paper folder in person or upload PDFs securely. Call (555) 010-6095 to reserve your slot.</p></div>
+  </section>
+</main>
+<footer>Bramble &amp; Pine Tax Prep (Fictional Concept) · (555) 010-6095</footer>
+</body></html>

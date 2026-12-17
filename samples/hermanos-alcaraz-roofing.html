@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hermanos Alcaraz Roofing — Concept Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#162D46;--terra:#D94E2A;--bg:#F7F9FB;--ink:#17222E;--muted:#556575;--line:#DCE3EB;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Open Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .topbar{background:var(--terra);color:#fff;font-size:13px;font-weight:700;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:12px}
+  .logo{font-family:Montserrat,sans-serif;font-weight:900;font-size:21px;color:var(--navy);letter-spacing:-.02em}
+  .logo span{color:var(--terra)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:8px;font-family:Montserrat,sans-serif;font-weight:800;font-size:13.5px;text-decoration:none}
+  .btn-t{background:var(--terra);color:#fff}
+  .btn-n{background:var(--navy);color:#fff}
+  .hero{position:relative;color:#fff;padding:54px 0;background:linear-gradient(100deg,rgba(22,45,70,.93) 44%,rgba(22,45,70,.52) 100%),url("../assets/photos/roofing.webp") center/cover no-repeat}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+  .bi{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;margin-bottom:14px}
+  h1{font-family:Montserrat,sans-serif;font-size:clamp(30px,4.5vw,46px);line-height:1.08;margin-bottom:14px}
+  .lead{font-size:16px;color:#DFE8F2;margin-bottom:22px}
+  .quote-box{background:#fff;color:var(--ink);border-radius:14px;padding:24px;box-shadow:0 20px 44px rgba(0,0,0,.22)}
+  .quote-box h2{font-family:Montserrat,sans-serif;font-size:19px;color:var(--navy);margin-bottom:12px}
+  .fld{background:#F3F6FA;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13.5px;color:var(--muted);margin-bottom:10px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:38px 0 54px}
+  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:10px;padding:22px}
+  .card h3{font-family:Montserrat,sans-serif;font-size:18px;color:var(--navy);margin-bottom:8px}
+  .card p{font-size:14px;color:var(--muted)}
+  footer{background:var(--navy);color:#C3D3E4;padding:20px 0;text-align:center;font-size:13px}
+  @media(max-width:760px){.hero-grid,.grid3{grid-template-columns:1fr}}
+</style></head><body>
+<div style="background:#102236;color:#E9F1FA;font:600 12px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;">
+  <span>Concept design by <strong>WiscoWebCo</strong> — fictional business, for demonstration only.</span>
+  <a href="../index.html#portfolio" style="color:#E9F1FA;text-decoration:underline;opacity:.9;">← Back to Portfolio</a>
+</div>
+<div class="topbar"><div class="wrap"><span>Licensed &amp; Insured Roofing &amp; Siding · Se Habla Español</span><span>Free Storm &amp; Roof Inspections · (555) 010-8041</span></div></div>
+<header><div class="wrap nav">
+  <div class="logo">HERMANOS ALCARAZ <span>ROOFING</span></div>
+  <a class="btn btn-t" href="#quote">Free Roof Estimate</a>
+</div></header>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="bi">Family-Owned Crew · 10-Year Workmanship Warranty</span>
+    <h1>Built to weather every Midwest storm.</h1>
+    <p class="lead">Complete tear-offs, architectural shingle replacement, metal roofs, seamless gutters, and hail-damage inspections — honest quotes with zero sales pressure.</p>
+    <a class="btn btn-t" href="#services">See Roofing Services</a>
+  </div>
+  <div class="quote-box" id="quote">
+    <h2>Request a Free Inspection</h2>
+    <div class="fld">Your Name &amp; Phone Number</div>
+    <div class="fld">Service: Full Replacement / Leak Repair / Siding</div>
+    <div class="fld">Best Day for Roof Check</div>
+    <a class="btn btn-n" style="width:100%" href="#services">Book Free Estimate →</a>
+  </div>
+</div></section>
+<section class="grid3 wrap" id="services">
+  <div class="card"><h3>Shingle &amp; Metal Roofs</h3><p>Full tear-off, ice-and-water shield underlayment, ridge venting, and spotless magnetic nail cleanup.</p></div>
+  <div class="card"><h3>Storm &amp; Hail Repairs</h3><p>Fast tarp-outs, honest photo documentation of wind or hail damage, and straightforward repair pricing.</p></div>
+  <div class="card"><h3>Siding, Soffit &amp; Gutters</h3><p>Vinyl and fiber-cement siding upgrades plus 5" and 6" seamless aluminum gutters built for heavy snowmelt.</p></div>
+</section>
+<footer>Hermanos Alcaraz Roofing (Fictional Concept) · Se Habla Español · (555) 010-8041</footer>
+</body></html>
