@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pourman's Pub and Grill — Sullivan, WI | Concept Redesign</title>
+<style>
+  :root{--bg:#fbf7f0;--card:#ffffff;--ink:#231b17;--muted:#6d5f57;--red:#b8332a;--gold:#e8a838;--dark:#231b17;--line:#e7ddd0;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  header{background:var(--dark);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:12px}
+  .brand{font-weight:900;font-size:20px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+  .badge{background:var(--red);color:#fff;font-size:12px;padding:4px 8px;border-radius:6px;font-weight:800;letter-spacing:.04em}
+  .nav-links{display:flex;gap:20px;font-size:14px;color:#d6cbc3}
+  .nav-links a{color:inherit;text-decoration:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-gold{background:var(--gold);color:#231b17}
+  .btn-outline{border:1.5px solid var(--ink);color:var(--ink)}
+  .hero{padding:44px 0 36px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#fff8ec 0%,#f7ead8 100%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+  .tag{color:var(--red);font-weight:800;font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+  h1{font-size:clamp(30px,4.6vw,48px);line-height:1.06;letter-spacing:-.03em;margin-bottom:14px}
+  .lead{color:var(--muted);font-size:16.5px;margin-bottom:22px;max-width:48ch}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px}
+  .board{background:var(--dark);color:#fdf8f0;border-radius:18px;padding:22px;border:3px solid var(--gold)}
+  .board h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .b-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14.5px}
+  .b-row:last-child{border-bottom:0}
+  .b-row span{color:#d0c4bc;font-size:13px;display:block}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:34px 0 48px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .card .k{display:inline-block;background:#fdf0ed;color:var(--red);font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;margin-bottom:10px}
+  .card h3{font-size:19px;margin-bottom:6px}
+  .card p{font-size:14px;color:var(--muted)}
+  footer{background:var(--dark);color:#c2b5ac;padding:20px 0;text-align:center;font-size:13px}
+  @media(max-width:760px){
+    .nav-links{display:none}
+    .hero{padding:26px 0}
+    .hero-grid,.cards{grid-template-columns:1fr}
+    .cta-row .btn{flex:1}
+  }
+</style>
+</head>
+<body>
+<div class="concept-banner" style="background:#8f241d;color:#fff6f2;font:600 12.5px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;letter-spacing:.01em;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;">
+  <span>Concept Redesign by <strong>Wisco Web Co.</strong> — Sample only, not affiliated with Pourman's Pub and Grill</span>
+  <a href="../index.html#portfolio" style="color:#fff6f2;text-decoration:underline;opacity:.92;white-space:nowrap;">← Back to Portfolio</a>
+</div>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="badge">EST. SULLIVAN</span>Pourman's Pub &amp; Grill</div>
+    <nav class="nav-links"><a href="#pizza">Pizza</a><a href="#grill">Grill</a><a href="#specials">Game Day</a></nav>
+    <a class="btn btn-gold" href="#order">Order Carryout</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="tag">Sullivan, WI · Tavern Pizza &amp; Pub Classics</div>
+        <h1>Crispy tavern-cut pizza, cold drafts &amp; zero fuss.</h1>
+        <p class="lead">Your hometown spot in Sullivan for thin-crust pizzas, Friday fish fry, Sunday game-day pitchers, and fast carryout ordering.</p>
+        <div class="cta-row">
+          <a class="btn btn-red" href="#order">Order Online / Pickup</a>
+          <a class="btn btn-outline" href="#pizza">Browse Menu</a>
+        </div>
+      </div>
+      <div class="board" id="specials">
+        <h2>Tonight at Pourman's · Sample</h2>
+        <div class="b-row"><div><strong>16" Supreme Tavern Pie</strong><span>Sausage, pepperoni, mushroom, onion, green pepper</span></div><strong>$21</strong></div>
+        <div class="b-row"><div><strong>Garlic Parm Wings (12)</strong><span>Served with celery &amp; house ranch</span></div><strong>$15</strong></div>
+        <div class="b-row"><div><strong>Pub Patty Melt</strong><span>Grilled rye, caramelized onions, Swiss &amp; American</span></div><strong>$13</strong></div>
+        <div class="b-row"><div><strong>Fish Fry Fridays</strong><span>Hand-dipped cod or baked haddock · 4pm–9pm</span></div><strong>$16</strong></div>
+      </div>
+    </div>
+  </section>
+  <section class="cards" id="pizza">
+    <div class="card"><span class="k">House Specialty</span><h3>Thin-Crust Pizzas</h3><p>Cracker-crisp Wisconsin tavern crust cut in squares, loaded with real mozzarella and local sausage.</p></div>
+    <div class="card"><span class="k">Every Sunday</span><h3>Game-Day Specials</h3><p>Big screens, bucket specials, and hot appetizers ready for kickoff — no outdated notices, always current.</p></div>
+    <div class="card"><span class="k">Fast Pickup</span><h3>Call or Order Online</h3><p>Tap once from your phone to place a carryout order on your way home through Sullivan.</p></div>
+  </section>
+</main>
+<footer>Concept sample created by Wisco Web Co. — Not affiliated with Pourman's Pub and Grill. Menu items &amp; prices are illustrative placeholders.</footer>
+</body>
+</html>

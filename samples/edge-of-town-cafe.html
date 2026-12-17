@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edge of Town Cafe — Palmyra, WI | Concept Redesign</title>
+<style>
+  :root{--bg:#fdfaf3;--card:#ffffff;--ink:#2d241e;--muted:#6f6258;--sage:#3f6e52;--honey:#e09b2d;--line:#ebe1cf;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:12px}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:22px;color:var(--sage);display:flex;align-items:center;gap:9px}
+  .cup{width:34px;height:34px;border-radius:50%;background:#f7ebd2;display:grid;place-items:center;font-size:17px}
+  .nav-links{display:flex;gap:20px;font-size:14px;color:var(--muted)}
+  .nav-links a{color:inherit;text-decoration:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none}
+  .btn-sage{background:var(--sage);color:#fff}
+  .btn-soft{background:#f5e8cc;color:var(--ink)}
+  .hero{padding:44px 0 34px}
+  .hero-box{background:linear-gradient(135deg,#fff 0%,#f8efdc 100%);border:1px solid var(--line);border-radius:24px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+  .pill-tag{display:inline-block;background:#e8f2ec;color:var(--sage);font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin-bottom:12px;color:#241c16}
+  .lead{color:var(--muted);font-size:16px;margin-bottom:20px;max-width:46ch}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .hours-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 30px rgba(45,36,30,.06)}
+  .hours-card h2{font-size:14px;text-transform:uppercase;letter-spacing:.07em;color:var(--sage);margin-bottom:12px}
+  .h-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f2eadc;font-size:14px}
+  .h-row:last-child{border-bottom:0}
+  .menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:10px 0 48px}
+  .m-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+  .m-card h3{font-family:Georgia,serif;font-size:20px;color:var(--sage);margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid #f2eadc}
+  .dish{display:flex;justify-content:space-between;gap:12px;padding:8px 0}
+  .dish small{display:block;color:var(--muted);font-size:13px}
+  .dish b{color:var(--ink);white-space:nowrap}
+  footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:var(--muted);font-size:13px}
+  @media(max-width:760px){
+    .nav-links{display:none}
+    .hero{padding:20px 0}
+    .hero-box{padding:22px;grid-template-columns:1fr}
+    .menu-grid{grid-template-columns:1fr}
+    .btns .btn{flex:1}
+  }
+</style>
+</head>
+<body>
+<div class="concept-banner" style="background:#3f6e52;color:#f6fbf8;font:600 12.5px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;letter-spacing:.01em;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;">
+  <span>Concept Redesign by <strong>Wisco Web Co.</strong> — Sample only, not affiliated with Edge of Town Cafe</span>
+  <a href="../index.html#portfolio" style="color:#f6fbf8;text-decoration:underline;opacity:.92;white-space:nowrap;">← Back to Portfolio</a>
+</div>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="cup">☕</span>Edge of Town Cafe</div>
+    <nav class="nav-links"><a href="#breakfast">Breakfast</a><a href="#lunch">Lunch</a><a href="#visit">Visit Us</a></nav>
+    <a class="btn btn-sage" href="#visit">Call for Carryout</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-box">
+      <div>
+        <span class="pill-tag">Palmyra, WI · Homestyle Breakfast &amp; Lunch</span>
+        <h1>Hot coffee, fluffy pancakes &amp; friendly faces.</h1>
+        <p class="lead">Start your morning in Palmyra with made-from-scratch skillets, bottomless coffee, daily soup specials, and homemade pie.</p>
+        <div class="btns">
+          <a class="btn btn-sage" href="#breakfast">See Full Menu</a>
+          <a class="btn btn-soft" href="#visit">Directions &amp; Hours</a>
+        </div>
+      </div>
+      <div class="hours-card" id="visit">
+        <h2>Hours &amp; Info (Sample)</h2>
+        <div class="h-row"><span>Tue – Fri</span><strong>6:30 AM – 2:00 PM</strong></div>
+        <div class="h-row"><span>Sat – Sun</span><strong>7:00 AM – 2:00 PM</strong></div>
+        <div class="h-row"><span>Monday</span><strong>Closed</strong></div>
+        <div class="h-row"><span>Town</span><strong>Palmyra, WI</strong></div>
+      </div>
+    </div>
+  </section>
+  <section class="menu-grid" id="breakfast">
+    <div class="m-card">
+      <h3>Morning Favorites</h3>
+      <div class="dish"><div><strong>Palmyra Country Skillet</strong><small>Hashbrowns, sausage, cheddar, onions &amp; two eggs</small></div><b>$11.95</b></div>
+      <div class="dish"><div><strong>Buttermilk Pancake Stack</strong><small>Three golden cakes with whipped butter &amp; syrup</small></div><b>$8.75</b></div>
+      <div class="dish"><div><strong>Three-Egg Denver Omelet</strong><small>Ham, peppers, onions, cheddar &amp; toast</small></div><b>$11.25</b></div>
+    </div>
+    <div class="m-card" id="lunch">
+      <h3>Homestyle Lunch</h3>
+      <div class="dish"><div><strong>Classic Patty Melt</strong><small>Grilled sourdough, Swiss, fried onions &amp; fries</small></div><b>$11.50</b></div>
+      <div class="dish"><div><strong>Hot Roast Beef Plate</strong><small>Real mashed potatoes &amp; homemade brown gravy</small></div><b>$12.95</b></div>
+      <div class="dish"><div><strong>Daily Soup &amp; Half Sandwich</strong><small>Ask about today's kettle soup &amp; fresh pie slice</small></div><b>$9.95</b></div>
+    </div>
+  </section>
+</main>
+<footer>Concept sample created by Wisco Web Co. — Not affiliated with Edge of Town Cafe. Menu items, hours &amp; prices are illustrative placeholders.</footer>
+</body>
+</html>

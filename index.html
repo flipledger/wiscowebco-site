@@ -1,0 +1,1207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wisco Web Co. — Simple, Modern Websites for SE Wisconsin Local Businesses</title>
+  <meta name="description" content="Clean, mobile-friendly websites, readable menus, online ordering links, and Google Business Profile cleanup for restaurants, bars, and local trades across SE Wisconsin.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #FAF8F3;
+      --cream-deep: #F1ECE1;
+      --white: #FFFFFF;
+      --pine: #123524;
+      --pine-mid: #1D4D35;
+      --coral: #E85D3F;
+      --coral-dark: #CE4B2E;
+      --gold: #F4B942;
+      --teal: #1F7A8C;
+      --ink: #1B241F;
+      --muted: #56635B;
+      --line: #E3DCCE;
+      --radius: 20px;
+      --shadow: 0 18px 44px rgba(18, 53, 36, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Fraunces", Georgia, "Times New Roman", serif;
+      letter-spacing: -0.02em;
+      color: var(--pine);
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top color accent bar */
+    .ribbon {
+      height: 6px;
+      background: linear-gradient(90deg, var(--pine) 0 28%, var(--teal) 28% 54%, var(--gold) 54% 78%, var(--coral) 78% 100%);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 243, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 0;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 19px;
+      color: var(--pine);
+      letter-spacing: -0.02em;
+    }
+    .brand svg { width: 38px; height: 38px; flex-shrink: 0; }
+    .brand span small {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .nav-links a { text-decoration: none; transition: color .15s; }
+    .nav-links a:hover { color: var(--pine); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14.5px;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-coral {
+      background: var(--coral);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(232, 93, 63, 0.25);
+    }
+    .btn-coral:hover { background: var(--coral-dark); }
+    .btn-pine {
+      background: var(--pine);
+      color: var(--cream);
+    }
+    .btn-pine:hover { background: var(--pine-mid); }
+    .btn-outline {
+      background: var(--white);
+      color: var(--pine);
+      border: 1.5px solid var(--line);
+    }
+    .btn-outline:hover { border-color: var(--pine); }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+      position: relative;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(244, 185, 66, 0.24), transparent 36%),
+        radial-gradient(circle at 8% 78%, rgba(31, 122, 140, 0.14), transparent 34%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 42px;
+      align-items: center;
+    }
+    .region-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--pine);
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(18, 53, 36, 0.04);
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--coral);
+    }
+    .hero h1 {
+      font-size: clamp(36px, 5vw, 56px);
+      line-height: 1.06;
+      margin-bottom: 18px;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--coral);
+    }
+    .hero-lead {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 50ch;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--pine);
+    }
+    .hero-badges span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Hero right highlight card */
+    .hero-card {
+      background: var(--pine);
+      color: var(--cream);
+      border-radius: 26px;
+      padding: 28px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(18, 53, 36, 0.18);
+    }
+    .hero-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+    }
+    .price-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .price-mini {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      padding: 18px 16px;
+    }
+    .price-mini .amt {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--white);
+    }
+    .price-mini .amt small {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+    }
+    .price-mini p {
+      font-size: 13px;
+      color: #d7e3dc;
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+    .hero-checklist {
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      font-size: 14px;
+      color: #eef5f0;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .hero-checklist li {
+      display: flex;
+      gap: 9px;
+      align-items: baseline;
+    }
+    .check {
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    /* Area bar */
+    .area-bar {
+      background: var(--cream-deep);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 16px 0;
+    }
+    .area-flex {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px 26px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--pine);
+    }
+    .area-flex .lbl {
+      color: var(--muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+    }
+
+    /* Sections */
+    section.block { padding: 76px 0; }
+    .sec-head {
+      max-width: 700px;
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+    .sec-head h2 {
+      font-size: clamp(28px, 3.8vw, 40px);
+      line-height: 1.12;
+      margin-bottom: 12px;
+    }
+    .sec-head p {
+      font-size: 16.5px;
+      color: var(--muted);
+    }
+
+    /* Honesty notice banner */
+    .concept-note {
+      background: #FFF6E3;
+      border: 1.5px solid #F0D28B;
+      border-radius: 16px;
+      padding: 15px 20px;
+      margin-bottom: 32px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 14px;
+      color: #4A3912;
+    }
+    .concept-note strong { color: #2B2007; }
+
+    /* Portfolio grid */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+    .p-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .p-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 24px 52px rgba(18, 53, 36, 0.12);
+    }
+
+    /* Dual desktop + mobile mockup stage */
+    .mockup-stage {
+      position: relative;
+      padding: 22px 22px 20px;
+      background: linear-gradient(145deg, #EDE7DA 0%, #F7F3EA 100%);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: flex-end;
+      gap: 0;
+      min-height: 290px;
+    }
+    .p-card:nth-child(3n+1) .mockup-stage { background: linear-gradient(145deg, #E2EFE9 0%, #F4F8F5 100%); }
+    .p-card:nth-child(3n+2) .mockup-stage { background: linear-gradient(145deg, #FBECE6 0%, #FDF6F2 100%); }
+    .p-card:nth-child(3n+3) .mockup-stage { background: linear-gradient(145deg, #E3F1F4 0%, #F4F9FA 100%); }
+
+    .browser-frame {
+      width: 82%;
+      background: #1B241F;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(18, 30, 24, 0.18);
+      border: 1px solid rgba(18, 30, 24, 0.14);
+    }
+    .browser-bar {
+      height: 24px;
+      background: #26312B;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 0 10px;
+    }
+    .b-dot { width: 7px; height: 7px; border-radius: 50%; background: #5B6B62; }
+    .b-dot.r { background: #E85D3F; }
+    .b-dot.y { background: #F4B942; }
+    .b-dot.g { background: #59C173; }
+    .b-url {
+      margin-left: 8px;
+      font-size: 10px;
+      color: #B4C2B9;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .browser-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      background: #fff;
+    }
+
+    .phone-frame {
+      width: 27%;
+      margin-left: -9%;
+      position: relative;
+      z-index: 2;
+      background: #111714;
+      padding: 6px;
+      border-radius: 20px;
+      box-shadow: 0 16px 32px rgba(10, 20, 15, 0.28);
+      border: 2px solid #303B35;
+    }
+    .phone-notch {
+      width: 34%;
+      height: 5px;
+      background: #2C3630;
+      border-radius: 99px;
+      margin: 1px auto 5px;
+    }
+    .phone-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 17.5;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 13px;
+      background: #fff;
+    }
+
+    .p-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .p-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .p-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #EAF4F0;
+      color: var(--pine);
+    }
+    .p-sample-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--coral-dark);
+      background: #FDEEE9;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .p-body h3 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+    .p-body p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .p-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+    }
+    .p-town { font-weight: 700; color: var(--pine); }
+    .p-link {
+      font-weight: 800;
+      color: var(--teal);
+      text-decoration: none;
+    }
+    .p-link:hover { text-decoration: underline; }
+
+    /* Services */
+    .services-bg {
+      background: var(--white);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .svc-card {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 20px;
+    }
+    .svc-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      margin-bottom: 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+    .svc-card:nth-child(4n+1) .svc-icon { background: #E7F3EC; border-color: #C7E2D2; }
+    .svc-card:nth-child(4n+2) .svc-icon { background: #FDECE6; border-color: #F6CFC1; }
+    .svc-card:nth-child(4n+3) .svc-icon { background: #FEF5DF; border-color: #F5DC9B; }
+    .svc-card:nth-child(4n+4) .svc-icon { background: #E3F3F6; border-color: #BEDEE5; }
+    .svc-card h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--pine);
+      margin-bottom: 7px;
+    }
+    .svc-card p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+    .plan {
+      background: var(--white);
+      border: 1.5px solid var(--line);
+      border-radius: 24px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+    }
+    .plan.featured {
+      background: var(--pine);
+      color: var(--cream);
+      border-color: var(--pine);
+    }
+    .plan.featured h3, .plan.featured .plan-price { color: var(--white); }
+    .plan.featured p, .plan.featured li { color: #DCE8E0; }
+    .plan-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      background: #EAF4F0;
+      color: var(--pine);
+    }
+    .plan.featured .plan-badge { background: var(--gold); color: var(--pine); }
+    .plan h3 { font-size: 26px; margin-bottom: 8px; }
+    .plan-price {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.05;
+      margin: 10px 0 8px;
+      color: var(--pine);
+    }
+    .plan-price span {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .plan.featured .plan-price span { color: var(--gold); }
+    .plan ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin: 20px 0 26px;
+      font-size: 15px;
+      flex: 1;
+    }
+    .plan li { display: flex; gap: 10px; align-items: baseline; }
+    .plan li::before { content: "✓"; font-weight: 900; color: var(--coral); }
+    .plan.featured li::before { color: var(--gold); }
+
+    /* Contact */
+    .contact-wrap {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      box-shadow: var(--shadow);
+    }
+    .contact-info h2 { font-size: 32px; margin-bottom: 12px; }
+    .contact-info p { color: var(--muted); margin-bottom: 20px; }
+    .info-list {
+      display: grid;
+      gap: 12px;
+      font-size: 14.5px;
+    }
+    .info-item {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 13px 16px;
+    }
+    .info-item strong { display: block; color: var(--pine); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+    form.contact-form {
+      display: grid;
+      gap: 14px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--pine);
+      margin-bottom: 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      font: inherit;
+      font-size: 14.5px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--line);
+      background: var(--cream);
+      color: var(--ink);
+      transition: border-color .15s, background .15s;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+      background: var(--white);
+    }
+    textarea { min-height: 104px; resize: vertical; }
+    .form-status {
+      display: none;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: #E8F5EE;
+      border: 1px solid #B7DEC8;
+      color: var(--pine);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .form-status.show { display: block; }
+
+    /* Footer */
+    footer {
+      background: var(--pine);
+      color: #CBE0D4;
+      padding: 36px 0;
+      font-size: 13.5px;
+    }
+    .foot-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .foot-brand {
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--white);
+    }
+    .foot-note {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 12.5px;
+      color: #A7C4B4;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid, .contact-wrap { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .hero { padding: 38px 0 40px; }
+      section.block { padding: 54px 0; }
+      .portfolio-grid, .pricing-grid, .form-row, .services-grid { grid-template-columns: 1fr; }
+      .price-pair { grid-template-columns: 1fr; }
+      .contact-wrap { padding: 24px; }
+      .mockup-stage { min-height: 230px; padding: 16px; }
+      .hero-actions .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon" aria-hidden="true"></div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#123524"/>
+          <path d="M12 20L20.5 46H26.5L32 29.5L37.5 46H43.5L52 20H45.2L40.3 37.2L35 20H29L23.7 37.2L18.8 20H12Z" fill="#FAF8F3"/>
+          <circle cx="50" cy="14" r="5" fill="#F4B942"/>
+        </svg>
+        <span>Wisco Web Co.<small>SE Wisconsin</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#portfolio">Concept Work</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-coral" href="#contact">Get a Free Concept</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="region-pill"><span class="dot"></span>Local SE Wisconsin Web Studio</div>
+          <h1>Sharp websites for hometown spots — <em>without agency pricing.</em></h1>
+          <p class="hero-lead">We build fast, mobile-friendly websites for Wisconsin restaurants, pubs, cafes, and local trades. Readable phone menus, online ordering links, and clean Google listings — all kept simple.</p>
+          <div class="hero-actions">
+            <a class="btn btn-coral" href="#portfolio">See Desktop + Mobile Concepts</a>
+            <a class="btn btn-outline" href="#pricing">Simple Pricing</a>
+          </div>
+          <div class="hero-badges">
+            <span>★ Built for phones first</span>
+            <span>★ No agency retainers</span>
+            <span>★ You keep control of your domain &amp; ads</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Straightforward pricing summary">
+          <div class="hero-card-top">
+            <span>Straightforward Pricing</span>
+            <span>No Hidden Fees</span>
+          </div>
+          <div class="price-pair">
+            <div class="price-mini">
+              <div class="amt">$49 <small>one-time</small></div>
+              <p>Complete site build when you already own your domain.</p>
+            </div>
+            <div class="price-mini">
+              <div class="amt">$15 <small>/ month</small></div>
+              <p>All-in hosting, SSL &amp; occasional text or photo updates.</p>
+            </div>
+          </div>
+          <ul class="hero-checklist">
+            <li><span class="check">✓</span><span>Mobile menus that don't need pinch-to-zoom</span></li>
+            <li><span class="check">✓</span><span>Direct links to Toast, Square, Clover &amp; more</span></li>
+            <li><span class="check">✓</span><span>Google Business Profile cleanup &amp; local SEO</span></li>
+            <li><span class="check">✓</span><span>QR menu cards &amp; review flyers for your tables</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Service Area Strip -->
+    <div class="area-bar">
+      <div class="wrap area-flex">
+        <span class="lbl">Serving Local Businesses Across</span>
+        <span>Jefferson County</span>
+        <span>•</span>
+        <span>Lake Country</span>
+        <span>•</span>
+        <span>Waukesha County</span>
+        <span>•</span>
+        <span>Greater Milwaukee</span>
+      </div>
+    </div>
+
+    <!-- Portfolio -->
+    <section class="block" id="portfolio">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Sample Work · Concept Redesigns</span>
+          <h2>Same site, built to shine on desktop and phone.</h2>
+          <p>Most local customers look up hours, menus, and phone numbers from their car or couch. Here are six concept redesigns showing how we pair a clean desktop layout with a thumb-friendly mobile experience.</p>
+        </div>
+
+        <div class="concept-note" role="note">
+          <span aria-hidden="true">ℹ️</span>
+          <div><strong>Important note:</strong> Every example below is an <strong>independent concept redesign / sample</strong> created by Wisco Web Co. to demonstrate layout and mobile usability. None of these businesses are past or current clients, nobody has been contacted, and no testimonials or client results are implied.</div>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- 1. Black Frog Grille -->
+          <article class="p-card">
+            <div class="mockup-stage">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
+                  <span class="b-url">Concept · Black Frog Grille (Desktop)</span>
+                </div>
+                <img src="assets/portfolio/black-frog-grille-desktop.webp" alt="Black Frog Grille desktop concept redesign" width="960" height="600" loading="lazy">
+              </div>
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <img src="assets/portfolio/black-frog-grille-mobile.webp" alt="Black Frog Grille mobile concept redesign" width="390" height="844" loading="lazy">
+              </div>
+            </div>
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-tag">Pub &amp; Grill</span>
+                <span class="p-sample-pill">Concept Sample</span>
+              </div>
+              <h3>Black Frog Grille</h3>
+              <p>Bold pub-and-grill concept featuring a front-and-center Toast online ordering button, Friday fish fry highlights, and a scannable mobile menu.</p>
+              <div class="p-foot">
+                <span class="p-town">Sullivan, WI</span>
+                <a class="p-link" href="samples/black-frog-grille.html">Open Concept ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Pourman's Pub and Grill -->
+          <article class="p-card">
+            <div class="mockup-stage">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
+                  <span class="b-url">Concept · Pourman's Pub &amp; Grill (Desktop)</span>
+                </div>
+                <img src="assets/portfolio/pourmans-pub-desktop.webp" alt="Pourman's Pub and Grill desktop concept redesign" width="960" height="600" loading="lazy">
+              </div>
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <img src="assets/portfolio/pourmans-pub-mobile.webp" alt="Pourman's Pub and Grill mobile concept redesign" width="390" height="844" loading="lazy">
+              </div>
+            </div>
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-tag">Pub &amp; Pizza</span>
+                <span class="p-sample-pill">Concept Sample</span>
+              </div>
+              <h3>Pourman's Pub and Grill</h3>
+              <p>Warm tavern refresh spotlighting thin-crust pizza, game-day specials, and fast carryout links — clearing out cluttered legacy templates.</p>
+              <div class="p-foot">
+                <span class="p-town">Sullivan, WI</span>
+                <a class="p-link" href="samples/pourmans-pub.html">Open Concept ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Edge of Town Cafe -->
+          <article class="p-card">
+            <div class="mockup-stage">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
+                  <span class="b-url">Concept · Edge of Town Cafe (Desktop)</span>
+                </div>
+                <img src="assets/portfolio/edge-of-town-cafe-desktop.webp" alt="Edge of Town Cafe desktop concept redesign" width="960" height="600" loading="lazy">
+              </div>
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <img src="assets/portfolio/edge-of-town-cafe-mobile.webp" alt="Edge of Town Cafe mobile concept redesign" width="390" height="844" loading="lazy">
+              </div>
+            </div>
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-tag">Cafe &amp; Diner</span>
+                <span class="p-sample-pill">Concept Sample</span>
+              </div>
+              <h3>Edge of Town Cafe</h3>
+              <p>Bright, welcoming breakfast-and-lunch concept with hours right at the top, easy-to-read morning and lunch menus, and one-tap calling.</p>
+              <div class="p-foot">
+                <span class="p-town">Palmyra, WI</span>
+                <a class="p-link" href="samples/edge-of-town-cafe.html">Open Concept ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Sol de Mexico -->
+          <article class="p-card">
+            <div class="mockup-stage">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
+                  <span class="b-url">Concept · Sol de Mexico (Desktop)</span>
+                </div>
+                <img src="assets/portfolio/sol-de-mexico-desktop.webp" alt="Sol de Mexico desktop concept redesign" width="960" height="600" loading="lazy">
+              </div>
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <img src="assets/portfolio/sol-de-mexico-mobile.webp" alt="Sol de Mexico mobile concept redesign" width="390" height="844" loading="lazy">
+              </div>
+            </div>
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-tag">Mexican Restaurant</span>
+                <span class="p-sample-pill">Concept Sample</span>
+              </div>
+              <h3>Sol de Mexico</h3>
+              <p>Colorful, clean-branded cantina concept built for a real custom domain — zero third-party ad banners, clear mobile menu, and pickup button.</p>
+              <div class="p-foot">
+                <span class="p-town">Mukwonago, WI</span>
+                <a class="p-link" href="samples/sol-de-mexico.html">Open Concept ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Pizza Villa -->
+          <article class="p-card">
+            <div class="mockup-stage">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
+                  <span class="b-url">Concept · Pizza Villa (Desktop)</span>
+                </div>
+                <img src="assets/portfolio/pizza-villa-desktop.webp" alt="Pizza Villa desktop concept redesign" width="960" height="600" loading="lazy">
+              </div>
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <img src="assets/portfolio/pizza-villa-mobile.webp" alt="Pizza Villa mobile concept redesign" width="390" height="844" loading="lazy">
+              </div>
+            </div>
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-tag">Pizzeria</span>
+                <span class="p-sample-pill">Concept Sample</span>
+              </div>
+              <h3>Pizza Villa</h3>
+              <p>Classic hometown pizzeria concept designed for phone-first ordering with a prominent tap-to-call button and clear pizza sizes and pricing.</p>
+              <div class="p-foot">
+                <span class="p-town">Fort Atkinson, WI</span>
+                <a class="p-link" href="samples/pizza-villa.html">Open Concept ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. The Family Mechanic -->
+          <article class="p-card">
+            <div class="mockup-stage">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
+                  <span class="b-url">Concept · The Family Mechanic (Desktop)</span>
+                </div>
+                <img src="assets/portfolio/the-family-mechanic-desktop.webp" alt="The Family Mechanic desktop concept redesign" width="960" height="600" loading="lazy">
+              </div>
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <img src="assets/portfolio/the-family-mechanic-mobile.webp" alt="The Family Mechanic mobile concept redesign" width="390" height="844" loading="lazy">
+              </div>
+            </div>
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-tag">Auto Repair</span>
+                <span class="p-sample-pill">Concept Sample</span>
+              </div>
+              <h3>The Family Mechanic</h3>
+              <p>Trustworthy neighborhood auto-shop concept with clear repair categories, an instant service request box, and fast mobile navigation.</p>
+              <div class="p-foot">
+                <span class="p-town">Milwaukee, WI</span>
+                <a class="p-link" href="samples/the-family-mechanic.html">Open Concept ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="block services-bg" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">What We Do</span>
+          <h2>Everything a local spot needs online — nothing it doesn't.</h2>
+          <p>Practical web, menu, and local visibility work built for busy owners who would rather run their kitchen or shop than wrestle with website builders.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">🛠️</div>
+            <h3>Website Builds &amp; Fixes</h3>
+            <p>Brand-new mobile-friendly sites or quick rescues for broken links, expired builders, and outdated pages.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">📱</div>
+            <h3>Mobile Menus</h3>
+            <p>Clean, fast-loading menus built for phones — no tiny pinch-to-zoom PDFs or sideways scans.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">🍔</div>
+            <h3>Online Ordering Links</h3>
+            <p>Seamless buttons and setup linking straight to Toast, Square, Clover, and similar ordering platforms.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">📍</div>
+            <h3>Google Business Profile</h3>
+            <p>Cleanup and ongoing upkeep for hours, photos, categories, and website links so Google Maps is accurate.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">🔍</div>
+            <h3>Basic Local SEO</h3>
+            <p>Clean page titles, town keywords, and structured info so neighbors find you first when searching nearby.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">📣</div>
+            <h3>Social &amp; Promo Content</h3>
+            <p>Fresh graphics and posts for Friday fish fry, seasonal specials, live music, and local promos.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">🎯</div>
+            <h3>Meta Business &amp; Ads</h3>
+            <p>Campaign and ad content management where you always keep direct control of billing and budget caps.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon" aria-hidden="true">🧾</div>
+            <h3>QR Menu &amp; Review Flyers</h3>
+            <p>Print-ready table tents, counter QR cards, and Google review flyers that match your brand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="block" id="pricing">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Simple Pricing</span>
+          <h2>Clear numbers up front. Zero surprise invoices.</h2>
+          <p>Start with a one-time build or let us handle hosting and updates for a flat monthly rate.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="plan">
+            <span class="plan-badge">One-Time Build</span>
+            <h3>Launch Your Site</h3>
+            <div class="plan-price">$49 <span>one-time</span></div>
+            <p>Ideal if you already have a domain and want a clean, modern site up fast.</p>
+            <ul>
+              <li>Custom responsive design (desktop + mobile)</li>
+              <li>Readable mobile menu or service list</li>
+              <li>Direct links to Toast, Square, Clover, or phone ordering</li>
+              <li>Hours, map, and tap-to-call buttons</li>
+              <li>Basic local SEO setup</li>
+            </ul>
+            <a class="btn btn-pine" href="#contact">Ask About the $49 Build</a>
+          </div>
+
+          <div class="plan featured">
+            <span class="plan-badge">Hands-Off Care</span>
+            <h3>All-In Monthly</h3>
+            <div class="plan-price">$15 <span>/ month</span></div>
+            <p>Keep everything fast, secure, and up to date without ever touching a dashboard.</p>
+            <ul>
+              <li>Fast static hosting &amp; automatic SSL security</li>
+              <li>Occasional text, menu, price, and photo updates included</li>
+              <li>Holiday hours &amp; seasonal special swaps</li>
+              <li>Zero bloat, zero platform ad banners</li>
+              <li>Cancel anytime — no long-term contracts</li>
+            </ul>
+            <a class="btn btn-coral" href="#contact">Get Started — $15/mo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="block" id="contact" style="padding-top: 16px;">
+      <div class="wrap">
+        <div class="contact-wrap">
+          <div class="contact-info">
+            <span class="eyebrow">Say Hello</span>
+            <h2>Want to see a concept for your business?</h2>
+            <p>Tell us a little about your spot and what's bugging you about your current site (or if you don't have one yet). No pushy sales calls.</p>
+            <div class="info-list">
+              <div class="info-item">
+                <strong>Service Area</strong>
+                Jefferson County, Lake Country, Waukesha County &amp; Greater Milwaukee, WI
+              </div>
+              <div class="info-item">
+                <strong>Best Fit</strong>
+                Restaurants, bars, cafes, pizzerias, auto shops &amp; local trades
+              </div>
+              <div class="info-item">
+                <strong>How We Work</strong>
+                Plain-English updates, fast turnaround, and you always own your accounts &amp; ad billing
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="biz">Business Name *</label>
+                <input id="biz" name="biz" type="text" placeholder="e.g., Main Street Diner" required>
+              </div>
+              <div>
+                <label for="town">Town *</label>
+                <input id="town" name="town" type="text" placeholder="e.g., Sullivan, WI" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="reply">Email or Phone *</label>
+                <input id="reply" name="reply" type="text" placeholder="Best way to reach you" required>
+              </div>
+              <div>
+                <label for="need">What do you need?</label>
+                <select id="need" name="need">
+                  <option value="new-site">New website ($49 one-time)</option>
+                  <option value="all-in">Website + $15/mo all-in hosting &amp; updates</option>
+                  <option value="menu-ordering">Mobile menu / online ordering links</option>
+                  <option value="gbp-seo">Google Business Profile &amp; local SEO</option>
+                  <option value="social-meta">Social content / Meta ads / QR flyers</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="msg">Message</label>
+              <textarea id="msg" name="msg" placeholder="Tell us your current website (if any) or what you'd like fixed."></textarea>
+            </div>
+
+            <button class="btn btn-coral" type="submit">Send Note</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-flex">
+        <div class="foot-brand">Wisco Web Co.</div>
+        <div>Jefferson County · Lake Country · Waukesha County · Greater Milwaukee</div>
+      </div>
+      <div class="foot-note">
+        Portfolio items shown on this site are independent concept redesigns created as visual samples by Wisco Web Co. They do not represent past or current clients, endorsements, or affiliations with the businesses shown.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById("contactForm");
+      const status = document.getElementById("formStatus");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const biz = document.getElementById("biz").value.trim();
+        const town = document.getElementById("town").value.trim();
+        const reply = document.getElementById("reply").value.trim();
+        if (!biz || !town || !reply) {
+          status.textContent = "Please fill in your business name, town, and email or phone.";
+          status.classList.add("show");
+          return;
+        }
+        status.textContent = "Thanks, " + biz + "! This preview form is ready to connect to a live inbox endpoint when Wisco Web Co. launches — nothing was transmitted yet.";
+        status.classList.add("show");
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>

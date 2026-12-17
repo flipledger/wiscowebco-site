@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizza Villa — Fort Atkinson, WI | Concept Redesign</title>
+<style>
+  :root{--bg:#fcf8f1;--ink:#1f1c18;--muted:#665e54;--red:#c42b23;--green:#1e6b43;--cream:#fffdf8;--line:#e9decb;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:var(--cream);border-bottom:3px solid var(--red)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:12px}
+  .brand{font-family:Georgia,serif;font-weight:900;font-size:23px;color:var(--red);display:flex;align-items:center;gap:10px}
+  .slice{width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:17px}
+  .nav-links{display:flex;gap:20px;font-size:14px;color:var(--muted);font-weight:600}
+  .nav-links a{color:inherit;text-decoration:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 19px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .hero{padding:40px 0 32px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+  .notice{display:inline-flex;align-items:center;gap:8px;background:#eaf5ef;color:var(--green);font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+  h1{font-family:Georgia,serif;font-size:clamp(30px,4.5vw,47px);line-height:1.08;margin-bottom:12px}
+  .lead{color:var(--muted);font-size:16.5px;margin-bottom:20px;max-width:48ch}
+  .cta{display:flex;flex-wrap:wrap;gap:10px}
+  .menu-box{background:#fff;border:2px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 14px 36px rgba(31,28,24,.07)}
+  .menu-box h2{font-family:Georgia,serif;font-size:19px;color:var(--red);margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+  .menu-box h2 span{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);font-weight:700}
+  .row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+  .row:last-child{border-bottom:0}
+  .row small{display:block;color:var(--muted);font-size:12.5px}
+  .row b{color:var(--green);white-space:nowrap}
+  .sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:12px 0 46px}
+  .sz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .sz strong{display:block;font-size:20px;color:var(--red)}
+  .sz span{font-size:13.5px;color:var(--muted)}
+  footer{background:#1f1c18;color:#c9bfb2;padding:20px 0;text-align:center;font-size:13px}
+  @media(max-width:760px){
+    .nav-links{display:none}
+    .hero{padding:22px 0}
+    .hero-grid,.sizes{grid-template-columns:1fr}
+    .cta .btn{flex:1}
+  }
+</style>
+</head>
+<body>
+<div class="concept-banner" style="background:#9e2019;color:#fff7f5;font:600 12.5px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;letter-spacing:.01em;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;">
+  <span>Concept Redesign by <strong>Wisco Web Co.</strong> — Sample only, not affiliated with Pizza Villa</span>
+  <a href="../index.html#portfolio" style="color:#fff7f5;text-decoration:underline;opacity:.92;white-space:nowrap;">← Back to Portfolio</a>
+</div>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="slice">🍕</span>Pizza Villa</div>
+    <nav class="nav-links"><a href="#pies">Specialty Pies</a><a href="#pasta">Pasta &amp; Subs</a><a href="#call">Call to Order</a></nav>
+    <a class="btn btn-red" href="#call">📞 Tap to Call</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="notice">Fort Atkinson, WI · Classic Hometown Pizzeria</span>
+        <h1>Hand-rolled dough, house sauce &amp; bubbling mozzarella.</h1>
+        <p class="lead">A Fort Atkinson favorite for thin-crust specialty pizzas, oven-baked pasta, and hot Italian sandwiches. Call ahead for fast pickup.</p>
+        <div class="cta">
+          <a class="btn btn-red" href="#call">Call to Order Pickup</a>
+          <a class="btn btn-green" href="#pies">View Full Menu</a>
+        </div>
+      </div>
+      <div class="menu-box" id="pies">
+        <h2>Specialty Pizzas <span>12" / 14" / 16" (Sample)</span></h2>
+        <div class="row"><div><strong>The Villa Deluxe</strong><small>Italian sausage, pepperoni, mushroom, onion, green pepper</small></div><b>$17 / $20 / $23</b></div>
+        <div class="row"><div><strong>All-Meat Classic</strong><small>Sausage, pepperoni, Canadian bacon &amp; smoked bacon</small></div><b>$18 / $21 / $24</b></div>
+        <div class="row"><div><strong>Garden Veggie</strong><small>Mushroom, black olive, tomato, green pepper &amp; onion</small></div><b>$16 / $19 / $22</b></div>
+        <div class="row"><div><strong>Baked Mostaccioli</strong><small>House marinara, melted mozzarella &amp; garlic bread</small></div><b>$13.50</b></div>
+      </div>
+    </div>
+  </section>
+  <section class="sizes" id="call">
+    <div class="sz"><strong>Phone-First Carryout</strong><span>Quick tap-to-call button right from your phone</span></div>
+    <div class="sz"><strong>Dine-In &amp; Pickup</strong><span>Cozy Fort Atkinson dining room &amp; hot takeout</span></div>
+    <div class="sz"><strong>Easy Mobile Menu</strong><span>No tiny PDFs — clear sizes, toppings &amp; sides</span></div>
+  </section>
+</main>
+<footer>Concept sample created by Wisco Web Co. — Not affiliated with Pizza Villa. Menu items &amp; prices are illustrative placeholders.</footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sol de Mexico — Mukwonago, WI | Concept Redesign</title>
+<style>
+  :root{--bg:#fffaf4;--ink:#261710;--muted:#6e564a;--terra:#d94e28;--teal:#137a7f;--gold:#f4b324;--line:#f0dfd0;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .tile-bar{height:8px;background:repeating-linear-gradient(90deg,var(--terra) 0 28px,var(--gold) 28px 56px,var(--teal) 56px 84px)}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:12px}
+  .brand{font-weight:900;font-size:21px;color:var(--terra);display:flex;align-items:center;gap:9px;letter-spacing:-.02em}
+  .sun{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--terra));color:#fff;display:grid;place-items:center;font-size:17px}
+  .nav-links{display:flex;gap:20px;font-size:14px;color:var(--muted);font-weight:600}
+  .nav-links a{color:inherit;text-decoration:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 19px;border-radius:12px;font-weight:800;font-size:14px;text-decoration:none}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-teal{background:var(--teal);color:#fff}
+  .hero{padding:42px 0 34px;background:radial-gradient(circle at 90% 15%,rgba(244,179,36,.22),transparent 42%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+  .eyebrow{display:inline-block;background:#e4f4f4;color:var(--teal);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+  h1{font-size:clamp(31px,4.5vw,48px);line-height:1.06;letter-spacing:-.03em;margin-bottom:12px}
+  .lead{color:var(--muted);font-size:16.5px;margin-bottom:22px;max-width:48ch}
+  .cta{display:flex;flex-wrap:wrap;gap:10px}
+  .cantina{background:#261710;color:#fff8ef;border-radius:20px;padding:22px;position:relative;overflow:hidden}
+  .cantina h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .c-item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .c-item:last-child{border-bottom:0}
+  .c-item small{display:block;color:#d6bfb0;font-size:12.5px}
+  .c-item b{color:var(--gold);white-space:nowrap}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:12px 0 48px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+  .box h3{font-size:18px;margin-bottom:6px;color:var(--terra)}
+  .box p{font-size:14px;color:var(--muted)}
+  footer{background:#261710;color:#cbb5a6;padding:20px 0;text-align:center;font-size:13px}
+  @media(max-width:760px){
+    .nav-links{display:none}
+    .hero{padding:24px 0}
+    .hero-grid,.grid3{grid-template-columns:1fr}
+    .cta .btn{flex:1}
+  }
+</style>
+</head>
+<body>
+<div class="concept-banner" style="background:#b83d1c;color:#fff7f0;font:600 12.5px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;letter-spacing:.01em;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;">
+  <span>Concept Redesign by <strong>Wisco Web Co.</strong> — Sample only, not affiliated with Sol de Mexico</span>
+  <a href="../index.html#portfolio" style="color:#fff7f0;text-decoration:underline;opacity:.92;white-space:nowrap;">← Back to Portfolio</a>
+</div>
+<div class="tile-bar"></div>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="sun">☀</span>Sol de Mexico</div>
+    <nav class="nav-links"><a href="#menu">Menu</a><a href="#drinks">Margaritas</a><a href="#hours">Mukwonago</a></nav>
+    <a class="btn btn-terra" href="#order">Order Pickup</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Mukwonago, WI · Authentic Mexican Kitchen</span>
+        <h1>Sizzling fajitas, fresh guacamole &amp; house margaritas.</h1>
+        <p class="lead">Family recipes served warm in Mukwonago — from street-style tacos and enchiladas suizas to lime margaritas on the rocks.</p>
+        <div class="cta">
+          <a class="btn btn-terra" href="#order">Order Online</a>
+          <a class="btn btn-teal" href="#menu">Explore Mobile Menu</a>
+        </div>
+      </div>
+      <div class="cantina" id="menu">
+        <h2>House Favorites · Sample</h2>
+        <div class="c-item"><div><strong>Street Tacos (3)</strong><small>Carne asada, al pastor or carnitas · onion &amp; cilantro</small></div><b>$13.50</b></div>
+        <div class="c-item"><div><strong>Sizzling Fajitas</strong><small>Steak, chicken or combo with warm tortillas</small></div><b>$18.95</b></div>
+        <div class="c-item"><div><strong>Enchiladas Verdes</strong><small>Roasted tomatillo sauce, queso fresco, rice &amp; beans</small></div><b>$15.50</b></div>
+        <div class="c-item"><div><strong>House Lime Margarita</strong><small>100% blue agave tequila · rocks or frozen</small></div><b>$9.50</b></div>
+      </div>
+    </div>
+  </section>
+  <section class="grid3" id="drinks">
+    <div class="box"><h3>Lunch Specials Daily</h3><p>Fast, fresh lunch combos served Monday through Friday — easy to read right on your phone.</p></div>
+    <div class="box"><h3>Fresh Chips &amp; Salsa</h3><p>Warm tortilla chips, house-roasted salsa, and tableside-style guacamole made fresh all day.</p></div>
+    <div class="box" id="hours"><h3>Dine-In or Carryout</h3><p>Convenient Mukwonago location with easy pickup ordering and family taco packs.</p></div>
+  </section>
+</main>
+<footer>Concept sample created by Wisco Web Co. — Not affiliated with Sol de Mexico. Menu items &amp; prices are illustrative placeholders.</footer>
+</body>
+</html>
