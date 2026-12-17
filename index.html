@@ -732,6 +732,28 @@
       .mockup-stage { min-height: 230px; padding: 16px; }
       .hero-actions .btn { width: 100%; }
     }
+
+    /* Contact links (phone + email) */
+    .contact-pair { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
+    .contact-pair a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 700; white-space: nowrap; }
+    .contact-pair a:hover { text-decoration: underline; }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .header-contact { font-size: 13.5px; color: var(--pine); }
+    .contact-info .contact-pair { margin-bottom: 18px; }
+    .contact-info .contact-pair a { background: var(--cream); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; color: var(--pine); font-size: 14.5px; }
+    .foot-contact { margin-top: 14px; font-size: 14.5px; }
+    .foot-contact a { color: #FFFFFF; }
+    @media (max-width: 1080px) { .nav-links { display: none; } }
+    @media (max-width: 560px) {
+      .header-contact { font-size: 12.5px; }
+      .header-contact a[href^="mailto"] { display: none; }
+      .header-contact a[href^="tel"] span { display: none; }
+      .nav { flex-wrap: wrap; row-gap: 8px; }
+      .nav-right { flex-basis: 100%; justify-content: flex-end; }
+      .brand span small { white-space: nowrap; }
+      .nav-right { gap: 10px; }
+      .nav .btn-coral { padding: 10px 14px; font-size: 13px; }
+    }
   </style>
 </head>
 <body>
@@ -753,7 +775,10 @@
         <a href="#pricing">Pricing</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn-coral" href="#contact">Get a Free Concept</a>
+      <div class="nav-right">
+        <div class="contact-pair header-contact" aria-label="Studio contact"><a href="tel:+19203552274"><span aria-hidden="true">📞</span>(920) 355-2274</a><a href="mailto:hello@wiscowebco.com"><span aria-hidden="true">✉️</span>hello@wiscowebco.com</a></div>
+        <a class="btn btn-coral" href="#contact">Get a Free Concept</a>
+      </div>
     </div>
   </header>
 
@@ -1285,6 +1310,7 @@
             <span class="eyebrow">Say Hello</span>
             <h2>Want to see a concept for your business?</h2>
             <p>Tell us a little about your spot and what's bugging you about your current site (or if you don't have one yet). No pushy sales calls.</p>
+            <div class="contact-pair" aria-label="Studio contact"><a href="tel:+19203552274"><span aria-hidden="true">📞</span>(920) 355-2274</a><a href="mailto:hello@wiscowebco.com"><span aria-hidden="true">✉️</span>hello@wiscowebco.com</a></div>
             <div class="info-list">
               <div class="info-item">
                 <strong>Service Area</strong>
@@ -1350,6 +1376,7 @@
         <div class="foot-brand">WiscoWebCo</div>
         <div>Jefferson County · Lake Country · Waukesha County · Greater Milwaukee</div>
       </div>
+      <div class="contact-pair foot-contact" aria-label="Studio contact"><a href="tel:+19203552274"><span aria-hidden="true">📞</span>(920) 355-2274</a><a href="mailto:hello@wiscowebco.com"><span aria-hidden="true">✉️</span>hello@wiscowebco.com</a></div>
       <div class="foot-note">
         Portfolio items shown on this site are independent concept redesigns created as visual samples by WiscoWebCo They do not represent past or current clients, endorsements, or affiliations with the businesses shown.
       </div>
