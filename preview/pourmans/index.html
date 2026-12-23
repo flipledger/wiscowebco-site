@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pourman's Pub &amp; Grill | Sullivan, WI</title>
+  <meta name="description" content="Pourman's Pub &amp; Grill at 150 Main Street in Sullivan, Wisconsin. Fresh homemade Lake Country pizza, Friday fish fry, daily food &amp; drink specials, and hand-muddled Old Fashioneds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #2c2d30;
+      --charcoal-deep: #1e1f22;
+      --logo-bg: #363638;
+      --orange: #e85222;
+      --orange-dark: #c93f14;
+      --amber: #f2a93b;
+      --cream: #faf6f0;
+      --sand: #efe7dc;
+      --ink: #222326;
+      --muted: #5f6368;
+      --border: #e2d9cd;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    /* Preview bar */
+    .preview-bar {
+      background: #141517;
+      color: #d6d3ce;
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .preview-bar strong { color: var(--amber); }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--logo-bg);
+      border-bottom: 3px solid var(--orange);
+      box-shadow: 0 4px 18px rgba(0,0,0,0.22);
+    }
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand img {
+      height: 54px;
+      width: auto;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    nav a {
+      color: #f3f1ed;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: color 0.15s;
+    }
+    nav a:hover { color: var(--amber); }
+    .call-btn {
+      background: var(--orange);
+      color: var(--white) !important;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.15s, transform 0.15s;
+    }
+    .call-btn:hover { background: var(--orange-dark); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, rgba(28,29,32,0.86), rgba(38,32,29,0.78)),
+                  url('assets/exterior.jpg') center/cover no-repeat;
+      color: var(--white);
+      padding: 76px 20px 84px;
+    }
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: rgba(232, 82, 34, 0.22);
+      border: 1px solid rgba(232, 82, 34, 0.65);
+      color: #ffd3c4;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(2.8rem, 6vw, 4.4rem);
+      line-height: 1.02;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      margin-bottom: 14px;
+    }
+    .hero h1 span { color: var(--amber); }
+    .hero p.lead {
+      font-size: 1.12rem;
+      color: #e8e4de;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.98rem;
+      transition: transform 0.15s, background 0.15s;
+    }
+    .btn-primary { background: var(--orange); color: var(--white); }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
+    .btn-outline {
+      border: 2px solid rgba(255,255,255,0.45);
+      color: var(--white);
+      background: rgba(255,255,255,0.06);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.14); }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.93rem;
+      color: #dcd7d0;
+    }
+    .hero-card {
+      background: rgba(30, 31, 34, 0.88);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 44px rgba(0,0,0,0.35);
+    }
+    .hero-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .hero-card-body {
+      padding: 18px 20px;
+    }
+    .hero-card-body h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.45rem;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 4px;
+    }
+    .hero-card-body p {
+      font-size: 0.92rem;
+      color: #d9d4cd;
+    }
+
+    /* Quick info strip */
+    .strip {
+      background: var(--charcoal);
+      color: var(--white);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .strip-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      text-align: center;
+    }
+    .strip-item small {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.72rem;
+      color: var(--amber);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .strip-item strong { font-size: 0.98rem; font-weight: 600; }
+
+    /* Sections */
+    section { padding: 68px 20px; }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .section-head {
+      margin-bottom: 34px;
+      max-width: 680px;
+    }
+    .section-kicker {
+      color: var(--orange);
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .section-head h2 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(2.1rem, 4vw, 2.9rem);
+      text-transform: uppercase;
+      line-height: 1.06;
+      color: var(--charcoal-deep);
+      margin-bottom: 10px;
+    }
+    .section-head p { color: var(--muted); font-size: 1rem; }
+
+    /* Specials grid */
+    .specials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .special-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 4px 14px rgba(34,35,38,0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .day-pill {
+      align-self: flex-start;
+      background: var(--charcoal);
+      color: var(--amber);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 6px;
+    }
+    .special-card h3 {
+      font-size: 1.2rem;
+      color: var(--charcoal-deep);
+    }
+    .special-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.93rem;
+      color: #3c3f44;
+    }
+    .special-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 6px;
+    }
+    .special-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .price { font-weight: 700; color: var(--orange-dark); white-space: nowrap; }
+    .note { font-size: 0.84rem; color: var(--muted); }
+
+    /* Drinks band */
+    .drinks-section {
+      background: var(--charcoal-deep);
+      color: var(--white);
+    }
+    .drinks-section .section-head h2 { color: var(--white); }
+    .drinks-section .section-head p { color: #c7c3bc; }
+    .drinks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .drink-box {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px;
+      padding: 26px;
+    }
+    .drink-box h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.65rem;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 6px;
+    }
+    .drink-box .sub { color: #ccc6be; font-size: 0.92rem; margin-bottom: 16px; }
+    .drink-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.09);
+      font-size: 0.96rem;
+    }
+    .drink-row:last-child { border-bottom: none; }
+    .drink-row span:last-child { font-weight: 700; color: #ffd4a3; }
+
+    /* Menu section */
+    .menu-banner {
+      background: linear-gradient(135deg, #fff4ea, #fde7d6);
+      border: 2px solid var(--orange);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .menu-banner h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.6rem;
+      text-transform: uppercase;
+      color: var(--orange-dark);
+      margin-bottom: 4px;
+    }
+    .menu-banner p { color: #473930; max-width: 680px; font-size: 0.95rem; }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .menu-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+      cursor: pointer;
+      transition: transform 0.15s;
+    }
+    .menu-card:hover { transform: translateY(-2px); }
+    .menu-card img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      object-position: top;
+      background: #f2ece3;
+    }
+    .menu-card-foot {
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+    .menu-card-foot span { color: var(--orange-dark); font-size: 0.86rem; }
+
+    /* Story & Gallery */
+    .story-section { background: var(--sand); }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .story-points {
+      display: grid;
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .story-point {
+      background: var(--white);
+      border-left: 4px solid var(--orange);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .story-point h4 { font-size: 1rem; margin-bottom: 4px; color: var(--charcoal-deep); }
+    .story-point p { font-size: 0.92rem; color: var(--muted); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .gallery-grid figure {
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+    }
+    .gallery-grid figcaption {
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    /* Visit / Hours */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+    .visit-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+    }
+    .visit-card h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.55rem;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      color: var(--charcoal-deep);
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #f0e8dd;
+      font-size: 0.94rem;
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .social-chip {
+      display: inline-block;
+      padding: 9px 14px;
+      border-radius: 8px;
+      background: var(--sand);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .social-chip:hover { background: #e6dacb; }
+
+    /* Footer */
+    footer {
+      background: var(--logo-bg);
+      color: #cfcbc4;
+      padding: 36px 20px;
+      text-align: center;
+      border-top: 3px solid var(--orange);
+      font-size: 0.88rem;
+    }
+    footer img { height: 48px; margin: 0 auto 12px; }
+    footer p { margin-top: 6px; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15,16,18,0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-height: 92vh;
+      max-width: 94vw;
+      border-radius: 10px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    }
+    .lightbox button {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: var(--orange);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 860px) {
+      .hero-inner, .story-grid { grid-template-columns: 1fr; }
+      .strip-inner { grid-template-columns: 1fr; }
+      nav a:not(.call-btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    <strong>Website Preview</strong> &middot; Built by Wisco Web Co. &middot; Placeholder menu &amp; current-site photos ready for updated menu and pricing
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top"><img src="assets/logo.png" alt="Pourman's Pub &amp; Grill logo"></a>
+      <nav>
+        <a href="#specials">Daily Specials</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#visit">Hours &amp; Location</a>
+        <a class="call-btn" href="tel:2625932530">(262) 593-2530</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Sullivan, Wisconsin &middot; Since 1996</div>
+        <h1>Good Food. Good People. <span>Good Times.</span></h1>
+        <p class="lead">
+          Your neighborhood Lake Country pub and grill on Main Street in Sullivan. Homemade pizza made with local Wisconsin ingredients, Friday fish fry, daily specials, and hand-muddled Old Fashioneds.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#specials">See Daily Specials</a>
+          <a class="btn btn-outline" href="#menu">View Menu</a>
+          <a class="btn btn-outline" href="https://maps.google.com/?q=150+Main+Street+Sullivan+WI+53178" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>Address:</strong> 150 Main Street, Sullivan, WI 53178</span>
+          <span><strong>Dine-In &amp; Carry-Out:</strong> (262) 593-2530</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="assets/pizza-closeup.jpg" alt="Homemade Pourman's pizza with fresh Wisconsin ingredients">
+        <div class="hero-card-body">
+          <h3>Fresh-Made Lake Country Pizza</h3>
+          <p>Palms Mushrooms from Helenville, Milwaukee Italian sausage, Waukesha bakery crusts, and Joe's homemade sauce recipe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="strip-inner">
+      <div class="strip-item">
+        <small>Kitchen Hours</small>
+        <strong>Sat&ndash;Thu 11am&ndash;9pm &middot; Fri 11am&ndash;10pm</strong>
+      </div>
+      <div class="strip-item">
+        <small>Happy Hour</small>
+        <strong>Mon&ndash;Fri 11am&ndash;5pm &middot; Rail &amp; Domestic Tap Specials</strong>
+      </div>
+      <div class="strip-item">
+        <small>Friday Tradition</small>
+        <strong>Hand-Dipped Cod, Baked Cod &amp; Walleye Fish Fry</strong>
+      </div>
+    </div>
+  </div>
+
+  <section id="specials">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Every Week at Pourman's</div>
+        <h2>Daily Food Specials</h2>
+        <p>From Monday family night to our Friday Fish Fry, there is always a reason to stop in. Current specials shown below will be updated alongside the new menu.</p>
+      </div>
+
+      <div class="specials-grid">
+        <article class="special-card">
+          <span class="day-pill">Monday &middot; 11am&ndash;9pm</span>
+          <h3>Family Special</h3>
+          <ul class="special-list">
+            <li><span>Large 3-topping pizza, 8 pcs broasted chicken &amp; garlic bread</span><span class="price">$28.95</span></li>
+            <li><span>Upgrade to cheesy garlic bread</span><span class="price">+$1.00</span></li>
+          </ul>
+        </article>
+
+        <article class="special-card">
+          <span class="day-pill">Tuesday &middot; 11am&ndash;9pm</span>
+          <h3>Taco Tuesday (Dine-In)</h3>
+          <ul class="special-list">
+            <li><span>Soft-shell tacos (choose your toppings)</span><span class="price">$2.50</span></li>
+            <li><span>Taco Salad</span><span class="price">$8.95</span></li>
+            <li><span>Nachos</span><span class="price">$7.95</span></li>
+            <li><span>Chimichanga</span><span class="price">$8.95</span></li>
+          </ul>
+          <p class="note">Sour cream or salsa sides $0.50 each.</p>
+        </article>
+
+        <article class="special-card">
+          <span class="day-pill">Wednesday &middot; 11am&ndash;9pm</span>
+          <h3>Wing Wednesday</h3>
+          <ul class="special-list">
+            <li><span>Traditional bone-in (dine-in / carry-out)</span><span class="price">$1.00 / $1.05</span></li>
+            <li><span>Boneless wings (dine-in / carry-out)</span><span class="price">$0.80 / $0.85</span></li>
+          </ul>
+          <p class="note">11 flavors: Hot, BBQ, Spicy BBQ, Garlic Parmesan, Teriyaki, Spicy Teriyaki, Mango Habanero, Ninja, Sweet Thai Chili, Honey Mustard, Korean BBQ.</p>
+        </article>
+
+        <article class="special-card">
+          <span class="day-pill">Thursday</span>
+          <h3>Homemade Meatloaf</h3>
+          <ul class="special-list">
+            <li><span>Homemade meatloaf, garlic mashed potatoes, veggie &amp; toasted bread</span><span class="price">$10.95</span></li>
+          </ul>
+          <p class="note">Call (262) 593-2530 for details or carry-out orders.</p>
+        </article>
+
+        <article class="special-card">
+          <span class="day-pill">Friday Fish Fry</span>
+          <h3>Hand-Dipped &amp; Baked Fish</h3>
+          <ul class="special-list">
+            <li><span>Beer Battered Cod (4 pcs)</span><span class="price">$13.95</span></li>
+            <li><span>Baked Cod (11 oz seasoned fillet)</span><span class="price">$15.50</span></li>
+            <li><span>Cod &amp; Broasted Chicken Combo</span><span class="price">$16.00</span></li>
+            <li><span>Walleye Dinner (2 large fillets)</span><span class="price">$16.00</span></li>
+            <li><span>Perch Dinner (2 large fillets)</span><span class="price">$14.50</span></li>
+            <li><span>Bluegill Dinner</span><span class="price">$16.00</span></li>
+          </ul>
+          <p class="note">Served with homemade slaw, marble rye &amp; choice of potato. Make the beer-battered cod all-you-can-eat for $13. Cheesy hashbrowns, potato pancakes &amp; beer batter available after 4pm.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="drinks-section" id="drinks">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">At the Bar</div>
+        <h2>Drink Specials &amp; Old Fashioneds</h2>
+        <p>Cold domestic taps, weekday Happy Hour, and classic Wisconsin hand-muddled Old Fashioneds poured every day.</p>
+      </div>
+
+      <div class="drinks-grid">
+        <div class="drink-box">
+          <h3>Happy Hour</h3>
+          <p class="sub">Monday &ndash; Friday, 11am &ndash; 5pm</p>
+          <div class="drink-row"><span>Small Rail Drinks</span><span>$0.50 off</span></div>
+          <div class="drink-row"><span>Tall Rail Drinks</span><span>$1.00 off</span></div>
+          <div class="drink-row"><span>Domestic Tap Beer</span><span>$0.50 off</span></div>
+        </div>
+
+        <div class="drink-box">
+          <h3>Hand-Muddled Old Fashioneds</h3>
+          <p class="sub">All day, every day</p>
+          <div class="drink-row"><span>SoCo Old Fashioned</span><span>$5.50</span></div>
+          <div class="drink-row"><span>Korbel Old Fashioned</span><span>$5.50</span></div>
+          <div class="drink-row"><span>Rail Old Fashioned</span><span>$5.00</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Food Menu</div>
+        <h2>Our Menu</h2>
+      </div>
+
+      <div class="menu-banner">
+        <div>
+          <h3>New Menu Coming Soon</h3>
+          <p>We are putting the finishing touches on our updated menu and will post the full interactive menu here as soon as it is ready. In the meantime, tap either page below to browse our previous menu as a reference.</p>
+        </div>
+        <a class="btn btn-primary" href="tel:2625932530">Call to Order</a>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card" onclick="openLightbox('assets/menu-front.jpg', 'Current Menu - Front')">
+          <img src="assets/menu-front.jpg" alt="Pourman's current menu front page (placeholder)">
+          <div class="menu-card-foot">
+            Current Menu &ndash; Front Page
+            <span>Tap to zoom</span>
+          </div>
+        </div>
+        <div class="menu-card" onclick="openLightbox('assets/menu-back.jpg', 'Current Menu - Back')">
+          <img src="assets/menu-back.jpg" alt="Pourman's current menu back page (placeholder)">
+          <div class="menu-card-foot">
+            Current Menu &ndash; Back Page
+            <span>Tap to zoom</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story-section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div>
+          <div class="section-head" style="margin-bottom: 18px;">
+            <div class="section-kicker">About Pourman's</div>
+            <h2>Fresh Is Best Since 1996</h2>
+            <p>Originally opened by Joe Doubek in March 1996 and carried forward by Tiffany Rhodes since April 2019, Pourman's has been a Sullivan staple for nearly three decades.</p>
+          </div>
+          <div class="story-points">
+            <div class="story-point">
+              <h4>Local Wisconsin Ingredients</h4>
+              <p>Fresh mushrooms from Palms Mushrooms in Helenville, Italian sausage from Milwaukee, and pizza crusts from a local Waukesha bakery.</p>
+            </div>
+            <div class="story-point">
+              <h4>Joe's Homemade Sauce</h4>
+              <p>Our pizza sauce is still made in-house from the original recipe handed down by Joe Doubek.</p>
+            </div>
+            <div class="story-point">
+              <h4>Dine-In or Carry-Out</h4>
+              <p>Grab a table with friends, pull up a stool at the bar, or call ahead for hot carry-out on your way home.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure>
+            <img src="assets/exterior.jpg" alt="Pourman's Pub and Grill exterior on Main Street in Sullivan">
+            <figcaption>150 Main Street, Sullivan</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/fish-chicken.jpg" alt="Friday Fish Fry and broasted chicken dinner">
+            <figcaption>Fish Fry &amp; Broasted Chicken</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/meatloaf.jpg" alt="Thursday homemade meatloaf dinner">
+            <figcaption>Thursday Homemade Meatloaf</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/pizza-pan.jpg" alt="Fresh baked Pourman's pizza">
+            <figcaption>Fresh-Baked Lake Country Pizza</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Plan Your Visit</div>
+        <h2>Hours &amp; Location</h2>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Bar Hours</h3>
+          <div class="hours-row"><span>Monday &ndash; Thursday</span><strong>11:00 AM &ndash; Close</strong></div>
+          <div class="hours-row"><span>Friday &amp; Saturday</span><strong>11:00 AM &ndash; 2:30 AM</strong></div>
+          <div class="hours-row"><span>Sunday</span><strong>10:00 AM &ndash; Close</strong></div>
+        </div>
+
+        <div class="visit-card">
+          <h3>Kitchen Hours</h3>
+          <div class="hours-row"><span>Saturday &ndash; Thursday</span><strong>11:00 AM &ndash; 9:00 PM</strong></div>
+          <div class="hours-row"><span>Friday</span><strong>11:00 AM &ndash; 10:00 PM</strong></div>
+          <p class="note" style="margin-top: 12px;">Dine-in and carry-out available during kitchen hours.</p>
+        </div>
+
+        <div class="visit-card">
+          <h3>Find Us in Sullivan</h3>
+          <p style="margin-bottom: 10px;"><strong>150 Main Street</strong><br>Sullivan, WI 53178</p>
+          <p style="margin-bottom: 16px;">Phone: <a href="tel:2625932530" style="color: var(--orange-dark); font-weight: 700; text-decoration: none;">(262) 593-2530</a></p>
+          <a class="btn btn-primary" href="https://maps.google.com/?q=150+Main+Street+Sullivan+WI+53178" target="_blank" rel="noopener" style="width: 100%;">Open in Google Maps</a>
+          <div class="social-links">
+            <a class="social-chip" href="https://www.facebook.com/Pourmans-Pub-and-Grill-119660221415190" target="_blank" rel="noopener">Facebook</a>
+            <a class="social-chip" href="https://www.yelp.com/biz/HjPpHOqEkbb" target="_blank" rel="noopener">Yelp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <img src="assets/logo.png" alt="Pourman's Pub &amp; Grill">
+    <p>Pourman's Pub &amp; Grill &middot; 150 Main Street, Sullivan, WI 53178 &middot; (262) 593-2530</p>
+    <p style="opacity: 0.72; font-size: 0.8rem;">Preview site crafted by Wisco Web Co.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button type="button" onclick="closeLightbox()">Close</button>
+    <img id="lightbox-img" src="" alt="Menu page preview">
+  </div>
+
+  <script>
+    function openLightbox(src, alt) {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      img.alt = alt;
+      lb.classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body>
+</html>
